@@ -21,3 +21,5 @@ This will save time, protect people from fraud, and keep their inbox clean.
 
 ## Future Plan
 In the future, it can also detect spam messages on WhatsApp and SMS.
+## Summary
+This AI project detects spam and fake emails. It checks the words, links, and sender of an email, then tells the user if the email is spam or real. This protects people from fraud and keeps their inbox clean.
